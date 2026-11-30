@@ -8,22 +8,31 @@ A solo dice game, in playtesting.
 Open `index.html` in a web browser (double-click it). There is nothing to install. Your campaign
 saves itself in the browser as you play.
 
-## Phone layout
+## Mobile layout
 
 
 
-For portrait play, choose **Phone layout** on the title screen. The board stays
-in view; swipe the hands or use their edge arrows to see more dice and cards.
-Tap a hand card to read it before playing. **Inspect** shows a die's faces and
-related rules, and **Read** opens narration that does not fit its preview.
-Full readers can scroll. **Disable guide** silences automatic advice; it remains
-available to read from Menu. Choose **Original layout** in Menu to switch back.
+Narrow touch devices start in mobile layout automatically. In **Settings** on the
+title screen or in Menu, toggle **Layout: Mobile/Desktop** to override that choice.
+The initial detection supplies the default; your explicit choice is remembered
+on this browser. Preferences are separate from campaign saves.
+
+The board stays in view; swipe the hands or use their edge arrows. Tap a hand card
+to read it before playing. **Inspect** lets you choose an object without changing
+your play choice. **Read** opens a live message only when its preview clips.
+Desktop uses **Inspect: On/Off** above the dice to control hover/focus tips.
+**Guide tips** controls contextual advice; **Explorer's Guide** in Menu reads all
+the advice even when those tips are off.
 
 ## The bar at the bottom
 
-On the original layout, hover over a button to see its name.
+Named controls open **Inventory**, **Discards** and **Active**. Before Ingest,
+an acquired Charm takes the main area in its normal panel; minimize it to see
+the board and reopen it with **Inventory**. Desktop gives panels and readers
+more room; phone keeps one workspace open at a time.
 
-- **Menu** opens the campaign controls. **Load Game** is on the title screen.
-- **Download Campaign Data**, at the far right in the original layout, downloads
+- **☰ Menu** includes campaign controls, Rules, Log book, Box, Keys and display/help
+  preferences. **Load Game** is on the title screen.
+- **Data**, at the far right in desktop layout, downloads
   a record of your play for the designer. In phone mode, use **Export campaign** in Menu.
   Send that file when you are asked for it. It is not a save; use the Menu for that.
