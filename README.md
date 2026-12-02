@@ -20,7 +20,8 @@ on this browser. Preferences are separate from campaign saves.
 The board stays in view; swipe the hands or use their edge arrows. Tap a hand card
 to read it before playing. **Inspect** lets you choose an object without changing
 your play choice. **Read** opens a live message only when its preview clips.
-Desktop uses **Inspect: On/Off** above the dice to control hover/focus tips.
+Desktop uses **Inspect: On/Off** above the dice, or in the preparation footer,
+to control hover/focus tips.
 **Guide tips** controls contextual advice; **Explorer's Guide** in Menu reads all
 the advice even when those tips are off.
 
