@@ -1,4 +1,4 @@
-# Minor Light
+# Playing Minor Light
 
 A solo dice game, in playtesting.
 
@@ -30,10 +30,10 @@ the advice even when those tips are off.
 Named controls open **Inventory**, **Discards** and **Active**. Before Ingest,
 an acquired Charm takes the main area in its normal panel; minimize it to see
 the board and reopen it with **Inventory**. Desktop gives panels and readers
-more room; phone keeps one workspace open at a time.
+more room; mobile keeps one workspace open at a time.
 
 - **☰ Menu** includes campaign controls, Rules, Log book, Box, Keys and display/help
   preferences. **Load Game** is on the title screen.
 - **Data**, at the far right in desktop layout, downloads
-  a record of your play for the designer. In phone mode, use **Export campaign** in Menu.
+  a record of your play for the designer. In mobile mode, use **Export campaign** in Menu.
   Send that file when you are asked for it. It is not a save; use the Menu for that.
