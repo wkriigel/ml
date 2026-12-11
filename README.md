@@ -1,44 +1,51 @@
 # Minor Light
 v0.4.1
 
-![Minor Light title screen](docs/screenshots/title-screen.png)
+![Minor Light title screen, with a moth circling a candle above the campaign menu](screenshots/title-screen.png)
 
 A digital adaptation of an original physical tabletop roguelike, playable on desktop and mobile browsers.
 
-**[Available for playtesting](https://wkriigel.github.io/ml/)** 
+**[Available for playtesting](https://wkriigel.github.io/ml/)**
 
 Navigate a maze of your own making by creating pathways, gathering items, and learning new abilities while trying to survive the perils of night.
 
-- 50 custom dice containing pathway layouts, items, and abilities.
-- 30 collectible action cards with abilities that bend the rules in your favor.
+- 180 custom dice, 62 distinct, containing pathway layouts, items, and abilities.
+- 35 collectible action cards with abilities that bend the rules in your favor.
 - 8 power item types. Find candles, bells, campfires, dreams, moths, memories, and waypoint keys to aid in your survival.
-- 25 levels across a connected, multi-tiered world with ever-deepening challenges.
-- 6 character classes to unlock.
-- 5 possible endings.
+- 16 levels across a connected, multi-tiered world with ever-deepening challenges.
+- 7 character classes to unlock.
+- 3 possible endings.
 
 This package also includes a custom game design toolkit for building and maintaining game components, visual styles, copy, maps, and levels without writing code.
 
+## Screenshots
+
 | Desktop | Mobile |
 | --- | --- |
-| ![Desktop gameplay](docs/screenshots/gameplay.png) | <img src="docs/screenshots/mobile.png" width="320" alt="Mobile gameplay"> |
+| <img src="screenshots/gameplay.png" width="420" alt="Night play with connected pathway dice and the Lie card selecting a target"> | <img src="screenshots/mobile.png" width="260" alt="Portrait mobile layout with the board, dice hand, resources and touch controls"> |
+| *Connected pathway dice and action cards.* | *Mobile portrait layout* |
+
+<img src="screenshots/dice.png" width="420" alt="Objective and pathway dice in their trays">
 
 *Custom pathway and objective dice.*
 
-![Dice collection](docs/screenshots/dice.png)
+<img src="screenshots/cards.png" width="820" alt="Card supply showing green, purple, red and orange action cards">
 
 *Action cards, abilities, and color families.*
 
-![Card collection](docs/screenshots/cards.png)
+## Game design toolkit
 
-*Game design toolkit: world map, level configuration, and dice construction.*
+<img src="screenshots/authoring-tool.png" width="820" alt="Asset builder with a connected world map, level setup, dice palette and nine-cell face editor">
 
-![Asset builder](docs/screenshots/authoring-tool.png)
+*Asset builder: world map, level configuration, and dice construction.*
+
+<img src="screenshots/studio-colors.png" width="360" alt="Studio palette ramps for cards, dice, artwork and controls">
+
+*Studio: palette ramps for cards, dice, artwork, and controls.*
 
 ## Stack
 
-The project contains a bespoke system of documentation, design standards, roadmaps, and tickets. Development is tracked in Linear and split across multiple AI agents, with automated tests and repeatable gameplay scenarios.
-
-[Architecture](docs/current/ARCHITECTURE.md) · [Tooling](tools/README.md) · [Asset builder](tools/asset-builder/README.md) · [Play guide](docs/PLAYTESTING.md)
+The project contains a bespoke system of documentation, design standards, roadmaps, and tickets. Development is tracked in Linear and split across multiple engineer agents, with automated tests and repeatable gameplay scenarios.
 
 **Game:** JavaScript, HTML, CSS, Canvas.
 
@@ -48,16 +55,19 @@ The project contains a bespoke system of documentation, design standards, roadma
 
 **Model:**
 
+```
 Minor Light
 ├── World
-│   ├── Campaign
-│   ├── Gates
-│   ├── Maps
-│   └── Levels
+│   ├── Tiers
+│   ├── Map cards
+│   │   ├── Levels
+│   │   └── Seated dice
+│   ├── Routes between maps
+│   └── Charm
 ├── Player
-│   ├── Classes
-│   ├── Abilities
-│   ├── Resources
+│   ├── Runs and attempts
+│   ├── Destinies (classes)
+│   ├── Hand and bag
 │   └── Inventory
 ├── Game components
 │   ├── Dice
@@ -65,31 +75,45 @@ Minor Light
 │   │   ├── Cells
 │   │   └── Glyphs
 │   ├── Cards
-│   │   ├── Effects
-│   │   ├── Costs
-│   │   └── Duration
-│   ├── Charms
+│   │   ├── Action cards
+│   │   └── Rule cards
+│   ├── Chips
+│   │   ├── Memories
+│   │   ├── Waypoints
+│   │   └── Bells, campfires, censers
 │   └── Items
+│       ├── Candles
+│       └── Moths
 ├── Game systems
-│   ├── Pathways
-│   ├── Placement
-│   ├── Effect resolution
+│   ├── Placement and pathways
+│   ├── Glyph effects
+│   ├── Piece locations
+│   ├── Day and night
 │   ├── Progression
-│   └── Persistence
+│   └── Saves
 ├── Presentation
 │   ├── Shared renderers
+│   ├── Bitmap glyph font
 │   ├── Visual system
+│   ├── Motion
 │   ├── Desktop
 │   └── Mobile
-└── Authoring
-    ├── World editor
-    ├── Level editor
-    ├── Dice editor
-    ├── Studio
-    └── Card Lab
+├── Authoring
+│   ├── Asset builder
+│   │   ├── World editor
+│   │   ├── Level editor
+│   │   └── Dice editor
+│   ├── Studio
+│   └── Card Lab
+└── Verification
+    ├── Rules tests
+    ├── Interface tests
+    └── Browser workflows
+```
 
-**Release Versions:**
-* 4.0 (in progress) loot randomization, waypoints, metaprogression
-* 3.0 mobile support, action cards, classes
-* 2.0 world map
-* 1.0 initial duplication of physical game
+## Release versions
+
+- **0.4** (in progress): loot randomization, waypoints, metaprogression, continuous world, new objectives.
+- **0.3**: mobile support, action cards, classes, inventory, and die authoring.
+- **0.2**: world map, items with markers, and map authoring tool.
+- **0.1**: initial duplication of physical game.
