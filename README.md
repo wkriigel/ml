@@ -1,39 +1,95 @@
-# Playing Minor Light
+# Minor Light
+v0.4.1
 
-A solo dice game, in playtesting.
+![Minor Light title screen](docs/screenshots/title-screen.png)
 
-## Play
+A digital adaptation of an original physical tabletop roguelike, playable on desktop and mobile browsers.
 
+**[Available for playtesting](https://wkriigel.github.io/ml/)** 
 
-Open `index.html` in a web browser (double-click it). There is nothing to install. Your campaign
-saves itself in the browser as you play.
+Navigate a maze of your own making by creating pathways, gathering items, and learning new abilities while trying to survive the perils of night.
 
-## Mobile layout
+- 50 custom dice containing pathway layouts, items, and abilities.
+- 30 collectible action cards with abilities that bend the rules in your favor.
+- 8 power item types. Find candles, bells, campfires, dreams, moths, memories, and waypoint keys to aid in your survival.
+- 25 levels across a connected, multi-tiered world with ever-deepening challenges.
+- 6 character classes to unlock.
+- 5 possible endings.
 
+This package also includes a custom game design toolkit for building and maintaining game components, visual styles, copy, maps, and levels without writing code.
 
+| Desktop | Mobile |
+| --- | --- |
+| ![Desktop gameplay](docs/screenshots/gameplay.png) | <img src="docs/screenshots/mobile.png" width="320" alt="Mobile gameplay"> |
 
-Narrow touch devices start in mobile layout automatically. In **Settings** on the
-title screen or in Menu, toggle **Layout: Mobile/Desktop** to override that choice.
-The initial detection supplies the default; your explicit choice is remembered
-on this browser. Preferences are separate from campaign saves.
+*Custom pathway and objective dice.*
 
-The board stays in view; swipe the hands or use their edge arrows. Tap a hand card
-to read it before playing. **Inspect** lets you choose an object without changing
-your play choice. **Read** opens a live message only when its preview clips.
-Desktop uses **Inspect: On/Off** above the dice, or in the preparation footer,
-to control hover/focus tips.
-**Guide tips** controls contextual advice; **Explorer's Guide** in Menu reads all
-the advice even when those tips are off.
+![Dice collection](docs/screenshots/dice.png)
 
-## The bar at the bottom
+*Action cards, abilities, and color families.*
 
-Named controls open **Inventory**, **Discards** and **Active**. Before Ingest,
-an acquired Charm takes the main area in its normal panel; minimize it to see
-the board and reopen it with **Inventory**. Desktop gives panels and readers
-more room; mobile keeps one workspace open at a time.
+![Card collection](docs/screenshots/cards.png)
 
-- **☰ Menu** includes campaign controls, Rules, Log book, Box, Keys and display/help
-  preferences. **Load Game** is on the title screen.
-- **Data**, at the far right in desktop layout, downloads
-  a record of your play for the designer. In mobile mode, use **Export campaign** in Menu.
-  Send that file when you are asked for it. It is not a save; use the Menu for that.
+*Game design toolkit: world map, level configuration, and dice construction.*
+
+![Asset builder](docs/screenshots/authoring-tool.png)
+
+## Stack
+
+The project contains a bespoke system of documentation, design standards, roadmaps, and tickets. Development is tracked in Linear and split across multiple AI agents, with automated tests and repeatable gameplay scenarios.
+
+[Architecture](docs/current/ARCHITECTURE.md) · [Tooling](tools/README.md) · [Asset builder](tools/asset-builder/README.md) · [Play guide](docs/PLAYTESTING.md)
+
+**Game:** JavaScript, HTML, CSS, Canvas.
+
+**Authoring tools:** TypeScript, React, React Flow, Vite.
+
+**Testing:** Node.js, browser automation.
+
+**Model:**
+
+Minor Light
+├── World
+│   ├── Campaign
+│   ├── Gates
+│   ├── Maps
+│   └── Levels
+├── Player
+│   ├── Classes
+│   ├── Abilities
+│   ├── Resources
+│   └── Inventory
+├── Game components
+│   ├── Dice
+│   │   ├── Faces
+│   │   ├── Cells
+│   │   └── Glyphs
+│   ├── Cards
+│   │   ├── Effects
+│   │   ├── Costs
+│   │   └── Duration
+│   ├── Charms
+│   └── Items
+├── Game systems
+│   ├── Pathways
+│   ├── Placement
+│   ├── Effect resolution
+│   ├── Progression
+│   └── Persistence
+├── Presentation
+│   ├── Shared renderers
+│   ├── Visual system
+│   ├── Desktop
+│   └── Mobile
+└── Authoring
+    ├── World editor
+    ├── Level editor
+    ├── Dice editor
+    ├── Studio
+    └── Card Lab
+
+**Release Versions:**
+* 4.0 (in progress) loot randomization, waypoints, metaprogression
+* 3.0 mobile support, action cards, classes
+* 2.0 world map
+* 1.0 initial duplication of physical game
