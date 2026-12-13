@@ -1,5 +1,5 @@
 # Minor Light
-v0.4.1
+v0.4.2
 
 ![Minor Light title screen, with a moth circling a candle above the campaign menu](screenshots/title-screen.png)
 
