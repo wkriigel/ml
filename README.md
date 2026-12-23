@@ -9,7 +9,7 @@ A digital adaptation of an original physical tabletop roguelike, playable on des
 
 Navigate a maze of your own making by creating pathways, gathering items, and learning new abilities while trying to survive the perils of night.
 
-- 211 custom dice, 72 distinct, containing pathway layouts, items, and abilities.
+- 211 custom dice (72 distinct): containing pathway layouts, items, and abilities.
 - 41 collectible action cards with abilities that bend the rules in your favor.
 - 8 power item types. Find candles, bells, campfires, censers, dreams, moths, memories, and waypoints to aid in your survival.
 - 29 levels across a connected world of 6 tiers with ever-deepening challenges.
